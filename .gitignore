@@ -1,0 +1,7 @@
+﻿venv/
+**/build/
+**/intermediates/
+**/*.apk
+**/*.so
+**/*.h5
+**/*.keras
